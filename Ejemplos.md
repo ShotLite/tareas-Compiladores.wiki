@@ -5,5 +5,5 @@ Para la primera prueba se utilizara el condicional if:
 Como segundo ejemplo utilizaremos en ciclo While para observar el comportamiento del programa
 ![](https://cdn.discordapp.com/attachments/697840093456629863/780199453360521236/unknown.png)
 
-por ultimo observaremos que es lo que sucede cuando hay un error dentro del codigo que escribimos
+por ultimo observaremos que es lo que sucede cuando hay un error dentro del código que escribimos
 ![](https://cdn.discordapp.com/attachments/697840093456629863/780199996208447488/unknown.png)
